@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChartRail — Offline Knitting &amp; Crochet Chart PDF Workbench</title>
+  <style>
+    :root {
+      --bg: #FAF6F0;
+      --card: #FFFDFA;
+      --subtle: #F3ECE2;
+      --border: #E2D7C9;
+      --ink: #2E241F;
+      --muted: #6E5F56;
+      --accent: #B85038;
+      --sage: #3F6E58;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    nav a {
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    nav a.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(63, 110, 88, 0.14);
+      color: var(--sage);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 10px; font-size: 28px; line-height: 1.25; }
+    h2 { margin: 22px 0 10px; font-size: 19px; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .card strong { display: block; margin-bottom: 6px; color: var(--ink); }
+    footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="active" href="./index.html">ChartRail</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./support.html">Support</a>
+      <a href="./tokushoho.html">特定商取引法に基づく表記</a>
+    </nav>
+
+    <section class="hero">
+      <span class="badge">100% Offline · No Subscriptions · iOS</span>
+      <h1>ChartRail: Knit Chart PDF</h1>
+      <p>
+        A calm, local-first knitting and crochet chart PDF companion. Crop complex patterns, track your exact stitch row with a draggable normalized row ruler, and sync odd-row counts without accounts or recurring fees.
+      </p>
+      <p>
+        完全オフラインで使える編み図PDFワークベンチ。PDFの切り抜き、ドラッグ可能な行ガイド、奇数段（2段ごと）送り、段数・模様編みカウンター連動に対応しています。月額サブスクはありません。
+      </p>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <strong>Crop &amp; Synced Row Ruler</strong>
+        <p>Isolate just the chart grid and drag the highlight bar or advance row-by-row with haptic feedback.</p>
+      </div>
+      <div class="card">
+        <strong>Odd-Row Step (2x)</strong>
+        <p>Built for Japanese amizu and right-side-only lace charts—move the guide once every two rows.</p>
+      </div>
+      <div class="card">
+        <strong>Never Locks Your Data</strong>
+        <p>Free tier stays readable and exportable anytime via <code>.chartrail.json</code>. Pro is a single one-time unlock.</p>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 ChartRail · Contact: <a href="mailto:quannengjiaoshou@gmail.com">quannengjiaoshou@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
