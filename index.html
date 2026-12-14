@@ -110,6 +110,48 @@
       padding: 18px;
     }
     .card strong { display: block; margin-bottom: 6px; color: var(--ink); }
+    .demo-section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 290px;
+      gap: 24px;
+      align-items: center;
+    }
+    .demo-copy h2 { margin-top: 0; }
+    .demo-link {
+      display: inline-block;
+      margin-top: 8px;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .demo-player-wrap {
+      width: 100%;
+      max-width: 290px;
+      margin: 0 auto;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #171412;
+      box-shadow: 0 12px 28px rgba(46, 36, 31, 0.14);
+    }
+    .demo-player-wrap video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: #171412;
+    }
+    @media (max-width: 680px) {
+      .demo-section { grid-template-columns: 1fr; }
+    }
     footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
   </style>
 </head>
@@ -131,6 +173,25 @@
       <p>
         完全オフラインで使える iPhone・iPad 対応の編み図PDFワークベンチ。写真・カメラからの編み図PDF化、ドラッグ可能な行ガイド、奇数段（2段ごと）送り、縦十字ガイド、Apple Pencil 手書きメモ、段数ジャンプ＆取り消しに対応しています。
       </p>
+    </section>
+
+    <section class="demo-section" aria-label="Product Walkthrough Video">
+      <div class="demo-copy">
+        <span class="badge">v1.1 Product Walkthrough · 34s</span>
+        <h2>See ChartRail in Action</h2>
+        <p>
+          Watch the complete workflow: snap printed patterns or import PDFs, drag-crop the stitch grid, tap <code>+</code> with Odd-Row (<code>2x</code>) ruler sync, switch to cozy Night Mode with vertical crosshair on iPad, and keep everything 100% offline.
+        </p>
+        <p>
+          紙の編み図・PDF取り込みから、奇数段（2x）行ガイド連動、iPad 夜間モード＋縦十字ガイドまでを 34 秒で紹介しています。
+        </p>
+        <a class="demo-link" href="./promo-demo.mp4" target="_blank" rel="noopener">Watch / Download HD MP4 (9:16)</a>
+      </div>
+      <div class="demo-player-wrap">
+        <video controls playsinline preload="metadata" poster="./promo-poster.jpg">
+          <source src="./promo-demo.mp4" type="video/mp4" />
+        </video>
+      </div>
     </section>
 
     <div class="grid">
